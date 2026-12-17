@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', sans-serif;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+.btn        { @apply inline-flex items-center gap-2 rounded-lg px-3.5 py-2 text-sm font-medium transition; }
+.btn-primary{ @apply btn bg-brand-600 text-white hover:bg-brand-700 shadow-sm; }
+.btn-ghost  { @apply btn text-slate-700 hover:bg-slate-100; }
+.btn-danger { @apply btn bg-rose-600 text-white hover:bg-rose-700; }
+
+.card       { @apply bg-white rounded-xl border border-slate-200 shadow-card; }
+.input      { @apply w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-transparent; }
+.label      { @apply block text-xs font-medium text-slate-600 mb-1; }
+
+.table      { @apply w-full text-sm text-left; }
+.table th   { @apply px-4 py-3 font-semibold text-slate-600 bg-slate-50 border-b border-slate-200; }
+.table td   { @apply px-4 py-3 border-b border-slate-100; }
+.table tr:hover td { @apply bg-slate-50; }
+
+.badge      { @apply inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium; }

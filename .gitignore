@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+*.log
+# Course submission files (contain student data)
+*.pdf
+report/
